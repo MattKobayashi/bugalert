@@ -3,7 +3,7 @@
 # Keep builder and runtime on the same Python/OS image so the copied virtual
 # environment uses the same interpreter and native-library ABI. Refresh these
 # registry-verified manifest digests deliberately when applying security updates.
-FROM python:3.15-slim-trixie@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e AS python-base
+FROM python:3.15-slim-trixie@sha256:41ffdbb4535cfbbf0217721cee1e491b961b3e72f2bd53b5504317a11f3ad381 AS python-base
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1
